@@ -1,0 +1,25 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header{
+ background-color: black;
+ background-repeat: repeat-x repeat-y;
+}
+
+img{
+    width: 250px;
+    height: 250px;
+    margin-top: 350px;
+    margin-left: 800px;
+}
+
+button{
+    background-image: linear-gradient( green, blue);
+    padding: 10px 30px;
+    border-radius: 20px;
+    margin-top: 10px;
+    margin-left: 890px;
+}

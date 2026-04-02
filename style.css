@@ -1,0 +1,540 @@
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #0f0f0f;
+  --nav-bg:whitesmoke ;
+  --accent: #e8c97e;
+  --text: #f0ede6;
+  --muted: #888;
+}
+
+body {
+  /* background:; */
+  /* color: ; */
+  font-family: 'Georgia', serif;
+  min-height: 100vh;
+}
+
+/* ─── NAVBAR ─────────────────────────────── */
+nav {
+  background:whitesmoke;
+  border-bottom: 1px solid green;
+  padding: 0 2rem;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  z-index: 100;
+}
+
+nav img{
+    width: 100px;
+    height: 100px;
+}
+
+.logo {
+  font-size: 1.4rem;
+  letter-spacing: 0.12em;
+  color: var(--accent);
+  text-transform: uppercase;
+}
+
+/* ─── DESKTOP LINKS ───────────────────────── */
+.nav-links {
+  display: flex;
+  gap: 2.5rem;
+  list-style: none;
+}
+
+.nav-links a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.85rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: green;
+}
+
+/* ─── HAMBURGER BUTTON ────────────────────── */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 36px;
+  height: 36px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  z-index: 200;
+}
+
+.hamburger span {
+  display: block;
+  width: 100%;
+  height: 2px;
+  background: black;
+  border-radius: 2px;
+  transform-origin: center;
+  transition: transform 0.35s ease, opacity 0.25s ease, width 0.25s ease;
+}
+
+/* Animated X state */
+.hamburger.open span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+.hamburger.open span:nth-child(2) {
+  opacity: 0;
+  width: 0;
+}
+.hamburger.open span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* ─── MOBILE MENU ─────────────────────────── */
+.mobile-menu {
+  display: none;
+  position: absolute;
+  top: 64px;
+  left: 0;
+  right: 0;
+  background: var(--nav-bg);
+  border-bottom: 1px solid #2a2a2a;
+  overflow: hidden;
+  max-height: 0;
+  transition: max-height 0.4s ease, padding 0.3s ease;
+  z-index: 99;
+}
+
+.mobile-menu.open {
+  max-height: 400px;
+  padding: 1rem 0;
+}
+
+.mobile-menu ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+}
+
+.mobile-menu ul li a {
+  display: block;
+  padding: 0.9rem 2rem;
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.9rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  border-left: 2px solid transparent;
+  transition: color 0.2s, border-color 0.2s, padding-left 0.2s;
+}
+
+.mobile-menu ul li a:hover {
+  color: green;
+  border-left-color: green;
+  padding-left: 2.5rem;
+}
+/* eader starts ere */
+
+header h1 {
+    color: white;
+    font-size: 60px;
+    text-align: center;
+}
+
+header h1 b {
+    color: orange;
+}
+
+header .bold {
+    color: white;
+    font-size: 30px;
+    margin: 0px 850px;
+}
+.header-sect{
+    color: white;
+    border-radius: 60px;
+}
+
+.header-sect input{
+    background-color: whitesmoke;
+    border-radius: 20px;
+    border:1px solid black;
+    margin-right: 10px;
+    padding: 10px 40px;
+}
+
+.header-sect input::placeholder{
+    color: black;
+    font-size: 15px;
+}
+
+.header-sect{
+    background-color: white;
+    border-radius: 40px;
+    padding: 10px 20px;
+    margin-right: 30px;
+    width: 420px;
+    margin: 10px 650px;
+    margin-top: 50px;
+}
+.header-sect button{
+    background-image: linear-gradient(to right, hsl(136, 65%, 51%), hsl(192, 70%, 51%));
+    padding: 10px 20px;
+    color: white;
+    font-size: 10px;
+    border-radius: 20px;
+    margin-left: 20px;
+    border: none;
+}
+
+.head-sect{
+    margin-top: 30px;
+    background-color: white;
+    padding: 10px 20px;
+    width: 410px;
+    border-radius: 30px;
+    margin: 10px 650px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.head-sect select{
+    background-color: whitesmoke;
+    border-radius: 20px;
+    padding: 5px 10px;
+    margin: 0px 10px;
+}
+
+header{
+    background-image: url(images/car-header-image.jpg);
+    background-repeat: no-repeat;
+    width: 100%;
+    height: 80vh;
+    /* background-position:c; */
+    background-size: cover;
+}
+
+
+aside{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    background-image: linear-gradient(lightgreen, white);
+    padding: 20px 0px;
+}  
+
+.aside-sect{
+    margin: 20px 0px;
+    background: lightpink;
+    width: 250px;
+    padding: 10px 20px;
+    border-radius: 20px;
+    height: 250px;
+}
+
+.aside-secti{
+    margin: 20px 0px;
+    background: lightskyblue;
+    width: 250px;
+    padding: 0px 0px 30px 20px;
+    border-radius: 20px;
+    /* height: 230px */
+}
+
+.aside-sec{
+    margin: 20px 0px;
+    background: lightsteelblue;
+    width: 250px;
+    padding: 10px 20px;
+    border-radius: 20px;
+    height: 230px
+}
+
+aside img{
+    width: 200px;
+}
+
+section h1{
+    text-align: center;
+}
+
+section h1 b{
+    color: yellow;
+}
+
+.p {
+    text-align: center;
+    color: grey;
+    margin-top: 20px;
+    line-height: 1.5px;
+}
+
+.section-text img{
+    width: 150px;
+    height: 150px;
+}
+
+.section-text{
+    flex-direction: column;
+}
+
+.sct{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin: 20px 0px;
+}
+
+.section-text button{
+    background-image: linear-gradient(to right, lightgreen, lightskyblue);
+    padding: 7.5px 15px;
+    border-radius: 20px;
+    margin: 10px 0px;
+}
+
+.section-text{
+    display: flex;
+}
+
+main{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin: 60px 0px;
+}
+
+.main-sect{
+  background-image: url(images/gwagon.jpg);
+  padding: 20px 10px;
+  height: 400px;
+  background-position: bottom;
+  width: 400px;
+  background-size: cover;
+  line-height: 80px;
+  opacity: 0.8;
+  border-radius: 20px;
+}
+
+.main-sect:hover{
+  transform: scale(1.1);
+  transition: all 0.3s ease-in-out;
+}
+
+main h2{
+  color: white;
+  text-align: center;
+}
+
+main p{
+  color: white;
+  text-align: center;
+}
+
+main button{
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 10px 20px;
+  background: linear-gradient(to right,lightgreen, skyblue);
+  margin: 10px 130px ;
+}
+
+.mainly{
+  background-image: url(images/car-lamborghini.jpg);
+  padding: 20px 10px;
+  height: 400px;
+  background-position: bottom;
+  width: 400px;
+  background-size: cover;
+  line-height: 80px;
+  opacity: 0.8;
+  border-radius: 20px;
+}
+
+.mainly:hover{
+  transform: scale(1.1);
+  transition: all 0.3s ease-in-out;
+}
+
+article h1{
+  text-align: center;
+  margin: 20px 0px;
+}
+
+article h1 b{
+  color: yellow;
+}
+
+article p{
+  text-align: center;
+}
+
+.art{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 40px 0px;
+}
+
+.art1{
+  background-image: url(images/web.33.benz.background\ image.jpg);
+  color: white;
+  background-size: cover;
+  height: 200px;
+  width: 230px;
+  padding: 10px 20px;
+  border-radius: 10px;
+  background-position: center;
+}
+
+.art2{
+  background-image: url(images/mclaren.jpg);
+  color: white;
+  background-size: cover;
+  height: 200px;
+  width: 230px;
+  padding: 10px 20px;
+  border-radius: 10px;
+  background-position: center;
+}
+
+.art3{
+  background-image: url(images/car-suv.jpg);
+  color: white;
+  background-size: cover;
+  height: 200px;
+  width: 230px;
+  padding: 10px 20px;
+  border-radius: 10px;
+  background-position: center;
+}
+
+.art4{
+  background-image: linear-gradient(lightgreen,skyblue);
+  color: white;
+  background-size: cover;
+  height: 200px;
+  width: 230px;
+  padding: 10px 20px;
+  border-radius: 10px;
+  background-position: center;
+}
+
+footer{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 60px 0px 10px 0px;
+  background-color: whitesmoke;
+}
+
+footer img{
+  width: 90px;
+}
+
+footer ul li{
+  list-style-type: none;
+}
+
+footer ul li a{
+  color: #0f0f0f;
+  text-decoration: none;
+}
+/*media query*/
+@media screen and (max-width:850px){
+    .nav-links {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .mobile-menu {
+    display: block;
+  }
+    header{
+        background-size: cover;
+        width: 390px;
+        background-position:center;
+        margin-left: 0px;
+        height: 600px;
+    }
+
+    .head-sect{
+      margin-left: -1px;
+      width: 390px;
+    }
+
+    .header-sect{
+      margin-left: -1px;
+      width: 400px;
+    }
+
+    aside{
+      flex-direction: column;
+    }
+
+    .sct{
+      flex-direction: column;
+    }
+
+    .section-text{
+      padding: 20px 0px;
+    }
+
+    main{
+      flex-direction: column;
+    }
+
+    .main-sect{
+      width: 380px;
+      margin: 30px 0px;
+    }
+
+    .main-sect:hover{
+      transform: scale(0.9);
+      transition: all 0.3s ease-in-out;
+    }
+
+    .mainly{
+      width: 380px;
+    }
+
+    .mainly:hover{
+      transform: scale(0.9);
+      transition: all 0.3s ease-in-out;
+    }
+
+    .art{
+      flex-direction: column;
+    }
+
+    .art2{
+      margin: 20px 0px;
+    }
+
+    .art3{
+      margin: 0px 0px 20px 0px;
+    }
+
+    footer{
+      flex-direction: column;
+    }
+
+    footer ul {
+      padding: 10px 0px;
+    }
+}
